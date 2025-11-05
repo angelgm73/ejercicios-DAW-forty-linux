@@ -1,5 +1,5 @@
 # Repositorio con los ejercicios de repaso de Linux y Forty
 
-realizado por el : Rey 
+realizado por : Angel
 
-Url del repositorio remoto:
+Url del repositorio remoto de forty:https://github.com/angelgm73/forty
